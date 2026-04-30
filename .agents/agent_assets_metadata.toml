@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "zoWe6IDNJ4A4PPDZoaMWM"
+uri = "file://artifacts/portfolio/public/projects/maxpilot.png"
+type = "image"
+title = "SaaS workforce management dashboard"
+
+[[generated]]
+id = "9tq8Uq0np4qtetrYYKAZs"
+uri = "file://artifacts/portfolio/public/projects/bestbuymall.png"
+type = "image"
+title = "B2B Ecommerce platform portal"
